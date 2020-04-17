@@ -1,0 +1,7 @@
+Welcome to the browser-extensions wiki!
+
+
+| Extension Name | Edge Store                                                                                                                                      | Chrome Store                                                                                                                                 | Firefox |
+|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|---------|
+| Tab Count      | [Tab Counter For Microsoft Edge](https://www.microsoft.com/en-us/p/tab-count-for-microsoft-edge/9n1nslhmp93w?rtc=1&activetab=pivot:overviewtab) | [Tab Counter For Chrome](StartFragmenthttps://chrome.google.com/webstore/detail/tab-count/emimijfkhjihefldeopchhigcodkcimj?hl=enEndFragment) |         |
+|                |                                                                                                                                                 |                                                                                                                                              |         |
